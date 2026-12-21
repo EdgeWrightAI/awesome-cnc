@@ -43,6 +43,7 @@ A curated list of CNC (Computer Numerical Control) and Digital Fabrication resou
 - [SFM to RPM](https://www.cnccookbook.com/what-is-sfm-plus-sfm-to-rpm/) - What is Surface Feet per Minute and converting to spindle speed. ([CNC Cookbook](https://www.cnccookbook.com/))
 - [CNC Routing: Speeds and Feeds](https://calbryant.uk/blog/cnc-routing-speeds-and-feeds/) - Chip load, feeds and speeds, flute types, DOC (Depth Of Cut), oh my! ([Cal Bryant](https://calbryant.uk/))
 - [Understanding V-Bits for VCarving](https://www.learnyourcnc.com/blog/cnc-tip-understanding-vcarving) - Good visual for understanding cut width vs cut depth for different angle V-Bits. ([Kyle Ely, Learn Your CNC](https://www.learnyourcnc.com/)
+- [CNC Router Feeds and Speeds for Plywood](https://edgewright.ai/blog/cnc-router-feeds-and-speeds-for-plywood/) - Chip load, RPM and feed rates for plywood by bit size, in inch and metric. ([EdgeWright](https://edgewright.ai/))
 
 ### Workholding
 - [8 Ways to Hold Material in Place...](https://www.learnyourcnc.com/blog/8-ways-to-hold-material-in-place-while-machining-with-a-cnc-router) - ...While Machining with a CNC Router ([Kyle Ely, Learn Your CNC](https://www.learnyourcnc.com/).
@@ -67,6 +68,7 @@ A curated list of CNC (Computer Numerical Control) and Digital Fabrication resou
  - [Fusion 360, Autodesk](https://www.autodesk.com/products/fusion-360/overview) - CAD/CAM/CAE/PCB. (Windows/Mac)
  - [Carbide Create, Carvide 3D](https://carbide3d.com/carbidecreate/) - CAD/CAM. (Windows/Mac)
  - [Easel, Inventables](https://www.inventables.com/technologies/easel) - CAD/CAM. (cloud)
+ - [EdgeWright](https://edgewright.ai/) - CAD/CAM for CNC with image-to-toolpath, AI sign design and a cabinet generator. (cloud, free plan)
  - [PixelCNC: CAM For Artists](https://www.deftware.org/) - CAD/CAM. (Windows) 
  - [FreeCAD](https://www.freecad.org/) - CAD, 3D parametric modeler. (Windows/Mac/Linux, opensource)
    - [Freecad User Book](https://bassmatifreecad.github.io/FreecadUserBook/en/) - A users journey learning Freecad.
